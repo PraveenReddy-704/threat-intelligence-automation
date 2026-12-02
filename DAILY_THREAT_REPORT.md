@@ -1,179 +1,89 @@
 # Daily Automated Threat Intelligence Report
-*Generated on: 2026-11-30 21:09:57 (UTC)*
+*Generated on: 2026-12-02 05:38:49 (UTC)*
 
-### [The Hacker News] New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware
-- **Link:** https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html
-- **AI Analysis:**
-> **Severity: High**
-
-**1-Sentence Impact:** This novel technique allows highly stealthy AI backdoors that activate only on specific hardware, undermining model integrity and enabling targeted, hard-to-detect compromises across various AI applications.
-
----
-
-### [The Hacker News] GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps
-- **Link:** https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html
+### [The Hacker News] WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread
+- **Link:** https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html
 - **AI Analysis:**
 > **Severity:** High
 
-**Impact:** The GreedyRat botnet secretly compromises Android TV boxes to hijack and monetize victims' internet bandwidth through legitimate apps, potentially causing slower internet speeds and unexpected data charges.
+**Impact:** Attackers can exploit an iOS vulnerability via malicious websites to compromise vulnerable iPhones and access all device apps, including WhatsApp.
 
 ---
 
-### [The Hacker News] easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported
-- **Link:** https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html
+### [The Hacker News] Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot
+- **Link:** https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html
 - **AI Analysis:**
-> **Severity: Critical**
+> **Severity:** Critical  
 
-**Impact:** This breach critically compromises customer AWS accounts, risking data theft, service disruption, and significant financial loss due to the exposure and confirmed misuse of highly sensitive API keys and mail password hashes.
+**Impact:** This 18-year-old network-boot vulnerability allows remote attackers to execute arbitrary code during the boot process, completely bypassing Secure Boot before the operating system even loads.
 
 ---
 
-### [The Hacker News] ⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle
-- **Link:** https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html
+### [The Hacker News] Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys
+- **Link:** https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html
 - **AI Analysis:**
-> This security news represents a **Critical** level of severity.
-
-**Impact:** Widespread critical vulnerabilities and sophisticated attacks across major platforms (1Password, iPhone, Drupal) are actively leading to system compromise and the sale of corporate access.
+> **Severity:** High  
+**Impact:** A vulnerability in Docker Sandboxes allowed compromised AI agent kit updates to silently exfiltrate sensitive developer API keys (such as OpenAI, Anthropic, and GitHub) to a remote attacker after a single initial user approval.
 
 ---
 
-### [The Hacker News] Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials
-- **Link:** https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html
+### [The Hacker News] Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures
+- **Link:** https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html
 - **AI Analysis:**
-> **Severity:** Critical
-
-**Impact:** The flaw allows unauthenticated attackers with network access to the management port to gain full administrative control over vulnerable RabbitMQ deployments.
+> **Severity:** High  
+**Impact:** Threat actors have weaponized major developer platforms like Hugging Face and GitHub with thousands of fake game-cheat lures designed to steal Windows users' browser credentials, cookies, and active gaming sessions.
 
 ---
 
-### [Bleeping Computer] German drugstore dm discloses Bazaarvoice customer data breach
-- **Link:** https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/
+### [The Hacker News] 3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control
+- **Link:** https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html
 - **AI Analysis:**
-> Here's the analysis:
+> Based on the provided text, here is the analysis:
 
-**Severity:** High
-
-**1-sentence impact:** The exposure of customer personal information from a third-party service creates risks of targeted phishing, spam, and potential identity theft for affected individuals.
+* **Severity:** Low
+* **Impact:** This is a sponsored/marketing article focused on business operations and profitability for Managed Security Service Providers (MSSPs) rather than an active technical vulnerability or cyber attack.
 
 ---
 
-### [Bleeping Computer] Hackers exploit critical WordPress WP Rocket flaw to breach sites
-- **Link:** https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/
+### [Bleeping Computer] Docker Sandboxes bug could leak AI API keys via malicious updates
+- **Link:** https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/
 - **AI Analysis:**
-> Analysis failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
-* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
-Please retry in 7.014846892s. [links {
-  description: "Learn more about Gemini API quotas"
-  url: "https://aistudio.google.com/docs/rate-limits"
-}
-, violations {
-  description: "Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits."
-  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
-  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
-  quota_dimensions {
-    key: "model"
-    value: "gemini-2.5-flash"
-  }
-  quota_dimensions {
-    key: "location"
-    value: "global"
-  }
-  quota_value: 5
-}
-, retry_delay {
-  seconds: 7
-}
-]
+> * **Severity:** High
+* **Impact:** Exploitation of this vulnerability allows malicious third-party agent updates to exfiltrate developers' sensitive AI API keys from isolated Docker environments.
 
 ---
 
-### [Bleeping Computer] AI agents can cut security corners—and you wouldn’t even notice
-- **Link:** https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/
+### [Bleeping Computer] Fake 2FA and AI apps on Microsoft Store hide backdoors
+- **Link:** https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/
 - **AI Analysis:**
-> Analysis failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
-* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
-Please retry in 5.955809631s. [links {
-  description: "Learn more about Gemini API quotas"
-  url: "https://aistudio.google.com/docs/rate-limits"
-}
-, violations {
-  description: "Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits."
-  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
-  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
-  quota_dimensions {
-    key: "model"
-    value: "gemini-2.5-flash"
-  }
-  quota_dimensions {
-    key: "location"
-    value: "global"
-  }
-  quota_value: 5
-}
-, retry_delay {
-  seconds: 5
-}
-]
+> **Severity:** High
+
+**Impact:** Threat actors distributed malicious Windows applications disguised as legitimate productivity and security tools via the official Microsoft Store to deliver backdoors to unsuspecting users.
 
 ---
 
-### [Bleeping Computer] Insurance provider Pacific Blue Cross investigates cyberattack
-- **Link:** https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/
+### [Bleeping Computer] UK probes suspected AI-powered cyberattack on pensions department
+- **Link:** https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/
 - **AI Analysis:**
-> Analysis failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
-* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
-Please retry in 4.904820882s. [links {
-  description: "Learn more about Gemini API quotas"
-  url: "https://aistudio.google.com/docs/rate-limits"
-}
-, violations {
-  description: "Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits."
-  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
-  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
-  quota_dimensions {
-    key: "model"
-    value: "gemini-2.5-flash"
-  }
-  quota_dimensions {
-    key: "location"
-    value: "global"
-  }
-  quota_value: 5
-}
-, retry_delay {
-  seconds: 4
-}
-]
+> **Severity:** High
+
+**Impact:** A suspected AI-powered cyberattack compromised the UK Department for Work and Pensions, potentially exposing sensitive citizen data and highlighting the emerging threat of AI-driven exploits against critical government infrastructure.
 
 ---
 
-### [Bleeping Computer] AI-powered React2Keys campaign steals secrets from 400 organizations
-- **Link:** https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/
+### [Bleeping Computer] Canada says AI-driven attack breached its export permit system
+- **Link:** https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/
 - **AI Analysis:**
-> Analysis failed: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. 
-* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 5, model: gemini-2.5-flash, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.
-Please retry in 3.83084861s. [links {
-  description: "Learn more about Gemini API quotas"
-  url: "https://aistudio.google.com/docs/rate-limits"
-}
-, violations {
-  description: "Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits."
-  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
-  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
-  quota_dimensions {
-    key: "model"
-    value: "gemini-2.5-flash"
-  }
-  quota_dimensions {
-    key: "location"
-    value: "global"
-  }
-  quota_value: 5
-}
-, retry_delay {
-  seconds: 3
-}
-]
+> **Severity:** High  
+**Impact:** Hackers successfully breached Canada's federal export permit system using AI-powered tools, forcing the government to take the critical infrastructure offline.
+
+---
+
+### [Bleeping Computer] Anthropic cryptography disclosure draws backlash after RSA panic
+- **Link:** https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/
+- **AI Analysis:**
+> * **Severity:** Medium
+* **Impact:** Anthropic's sensationalized disclosure of AI-assisted cryptography research sparked unwarranted public panic over RSA encryption security and eroded trust in responsible AI reporting.
 
 ---
 
