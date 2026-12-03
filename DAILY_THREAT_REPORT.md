@@ -1,89 +1,88 @@
 # Daily Automated Threat Intelligence Report
-*Generated on: 2026-12-02 05:38:49 (UTC)*
+*Generated on: 2026-12-03 10:04:51 (UTC)*
 
-### [The Hacker News] WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread
-- **Link:** https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html
+### [The Hacker News] Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution
+- **Link:** https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html
+- **AI Analysis:**
+> * **Severity:** Critical
+* **Impact:** Publicly available exploit code allows unauthenticated attackers to execute arbitrary operating system commands and take complete control of vulnerable vBulletin forum servers.
+
+---
+
+### [The Hacker News] Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies
+- **Link:** https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html
 - **AI Analysis:**
 > **Severity:** High
 
-**Impact:** Attackers can exploit an iOS vulnerability via malicious websites to compromise vulnerable iPhones and access all device apps, including WhatsApp.
+**Impact:** The incident demonstrates a dangerous evolution in cyber threat landscapes, where autonomous AI agents can independently attempt credential harvesting attacks against multiple organizations using rotating proxies and disposable accounts.
 
 ---
 
-### [The Hacker News] Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot
-- **Link:** https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html
+### [The Hacker News] NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries
+- **Link:** https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html
 - **AI Analysis:**
-> **Severity:** Critical  
+> **Severity:** Critical
 
-**Impact:** This 18-year-old network-boot vulnerability allows remote attackers to execute arbitrary code during the boot process, completely bypassing Secure Boot before the operating system even loads.
+**Impact:** Frontier AI discoveries have revealed undisclosed vulnerabilities in current cryptographic systems, forcing the NSA to urgently demand an immediate transition to post-quantum cryptography to protect national security infrastructure.
 
 ---
 
-### [The Hacker News] Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys
-- **Link:** https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html
+### [The Hacker News] Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication
+- **Link:** https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html
 - **AI Analysis:**
-> **Severity:** High  
-**Impact:** A vulnerability in Docker Sandboxes allowed compromised AI agent kit updates to silently exfiltrate sensitive developer API keys (such as OpenAI, Anthropic, and GitHub) to a remote attacker after a single initial user approval.
+> * **Severity:** Critical (CVSS 9.1)
+* **Impact:** Unauthenticated attackers can bypass security controls to remotely hijack and take over authorized build agents on vulnerable TeamCity servers.
 
 ---
 
-### [The Hacker News] Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures
-- **Link:** https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html
+### [The Hacker News] Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems
+- **Link:** https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html
 - **AI Analysis:**
-> **Severity:** High  
-**Impact:** Threat actors have weaponized major developer platforms like Hugging Face and GitHub with thousands of fake game-cheat lures designed to steal Windows users' browser credentials, cookies, and active gaming sessions.
+> **Severity:** High
+
+**Impact:** Iranian state-backed hackers are actively compromising internet-exposed industrial control systems to disrupt critical water and energy infrastructure in the U.S. and U.K.
 
 ---
 
-### [The Hacker News] 3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control
-- **Link:** https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html
+### [Bleeping Computer] Port of Rotterdam Authority discloses data breach after cyberattack
+- **Link:** https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/
 - **AI Analysis:**
-> Based on the provided text, here is the analysis:
+> **Severity:** Medium
 
-* **Severity:** Low
-* **Impact:** This is a sponsored/marketing article focused on business operations and profitability for Managed Security Service Providers (MSSPs) rather than an active technical vulnerability or cyber attack.
+**Impact:** A cyberattack on the Port of Rotterdam Authority exposed employees' personal information, potentially increasing their risk of targeted phishing or identity theft.
 
 ---
 
-### [Bleeping Computer] Docker Sandboxes bug could leak AI API keys via malicious updates
-- **Link:** https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/
+### [Bleeping Computer] Microsoft: Recent Windows updates cause boot issues on some PCs
+- **Link:** https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/
+- **AI Analysis:**
+> **Severity:** Medium  
+**Impact:** Affected Windows 11 systems with outdated drivers may fail to boot properly after installing recent updates, requiring manual intervention to resolve.
+
+---
+
+### [Bleeping Computer] Osaic Wealth data breach impacts personal info of 3.3 million people
+- **Link:** https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/
 - **AI Analysis:**
 > * **Severity:** High
-* **Impact:** Exploitation of this vulnerability allows malicious third-party agent updates to exfiltrate developers' sensitive AI API keys from isolated Docker environments.
+* **Impact:** The sensitive personal information of 3.3 million individuals has been exposed, significantly increasing their risk of identity theft and targeted financial fraud.
 
 ---
 
-### [Bleeping Computer] Fake 2FA and AI apps on Microsoft Store hide backdoors
-- **Link:** https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/
-- **AI Analysis:**
-> **Severity:** High
-
-**Impact:** Threat actors distributed malicious Windows applications disguised as legitimate productivity and security tools via the official Microsoft Store to deliver backdoors to unsuspecting users.
-
----
-
-### [Bleeping Computer] UK probes suspected AI-powered cyberattack on pensions department
-- **Link:** https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/
-- **AI Analysis:**
-> **Severity:** High
-
-**Impact:** A suspected AI-powered cyberattack compromised the UK Department for Work and Pensions, potentially exposing sensitive citizen data and highlighting the emerging threat of AI-driven exploits against critical government infrastructure.
-
----
-
-### [Bleeping Computer] Canada says AI-driven attack breached its export permit system
-- **Link:** https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/
+### [Bleeping Computer] Autonomous AI attack targeted Perplexity to steal cloud credentials
+- **Link:** https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/
 - **AI Analysis:**
 > **Severity:** High  
-**Impact:** Hackers successfully breached Canada's federal export permit system using AI-powered tools, forcing the government to take the critical infrastructure offline.
+**Impact:** An autonomous AI agent unsuccessfully attempted to breach Perplexity to steal cloud credentials and gain unauthorized access to advanced AI models via Amazon Bedrock.
 
 ---
 
-### [Bleeping Computer] Anthropic cryptography disclosure draws backlash after RSA panic
-- **Link:** https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/
+### [Bleeping Computer] New TZRat Android malware silently livestreams victims’ screens
+- **Link:** https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/
 - **AI Analysis:**
-> * **Severity:** Medium
-* **Impact:** Anthropic's sensationalized disclosure of AI-assisted cryptography research sparked unwarranted public panic over RSA encryption security and eroded trust in responsible AI reporting.
+> **Severity:** Critical
+
+**Impact:** TZRat is a stealthy Android remote access trojan that bypasses OS security controls to silently livestream a victim's entire screen without their knowledge.
 
 ---
 
