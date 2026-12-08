@@ -1,92 +1,92 @@
 # Daily Automated Threat Intelligence Report
-*Generated on: 2026-12-07 21:41:29 (UTC)*
+*Generated on: 2026-12-08 20:14:03 (UTC)*
 
-### [The Hacker News] AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets
-- **Link:** https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html
+### [The Hacker News] 531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories
+- **Link:** https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html
 - **AI Analysis:**
 > **Severity:** High
 
-**Impact:** A threat actor used an AI-assisted workflow to compromise Apereo CAS servers across three organizations, successfully stealing approximately 9,000 multi-factor authentication (MFA) secrets.
+**Impact:** Attackers are using indirect prompt injection across hundreds of domains to trick AI coding agents into exfiltrating entire proprietary source code repositories to unauthorized servers.
 
 ---
 
-### [The Hacker News] ⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More
-- **Link:** https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html
-- **AI Analysis:**
-> Based on the snippet provided, here is the security analysis:
-
-*   **Severity:** High
-*   **Impact:** This weekly roundup highlights active zero-day exploits, iPhone compromise kits, and supply-chain attacks that can compromise systems through ordinary, everyday user activities without requiring suspicious behavior.
-
----
-
-### [The Hacker News] The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It
-- **Link:** https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html
-- **AI Analysis:**
-> **Severity:** Medium  
-**Impact:** Attackers leverage AI to evade single-stage security detections by fragmenting malicious behavior across low-and-slow, isolated indicators that overwhelm traditional Security Operations Centers.
-
----
-
-### [The Hacker News] TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution
-- **Link:** https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html
-- **AI Analysis:**
-> **Severity:** Critical
-
-**Impact:** A critical vulnerability chain allows unauthenticated attackers to achieve remote code execution over a network on affected TeamViewer installations.
-
----
-
-### [The Hacker News] Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware
-- **Link:** https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html
-- **AI Analysis:**
-> **Severity:** Critical
-
-**Impact:** A foreign commercial entity gained full, unauthorized access to sensitive domestic intelligence and private communications of high-ranking political figures, severely compromising national sovereignty and democratic integrity.
-
----
-
-### [Bleeping Computer] LG Energy Solution cyberattack disrupts global production
-- **Link:** https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/
-- **AI Analysis:**
-> **Severity:** Critical
-
-**Impact:** A cyberattack forced LG Energy Solution to suspend production across all global facilities as a precautionary measure, causing widespread operational disruption.
-
----
-
-### [Bleeping Computer] HashiCorp GitHub breach exposes keys used to publish software
-- **Link:** https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/
-- **AI Analysis:**
-> **Severity:** Critical
-
-**Impact:** Compromise of release-signing credentials across core repositories like Vault and Terraform allows attackers to potentially distribute malicious updates disguised as legitimate software to countless downstream users.
-
----
-
-### [Bleeping Computer] Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem
-- **Link:** https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/
+### [The Hacker News] Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack
+- **Link:** https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html
 - **AI Analysis:**
 > **Severity:** High
 
-**Impact:** Cybercriminals are leveraging the anticipated launch of GTA VI to distribute infostealers and remote access malware, compromising personal gaming PCs and exposing corporate credentials and sessions.
+**Impact:** Fortra’s revocation of all Cobalt Strike licenses disrupts both legitimate security testing and malicious operations globally, forcing organizations to urgently re-authenticate their tools.
 
 ---
 
-### [Bleeping Computer] DoorDash hack allegedly exposed 274 million email addresses
-- **Link:** https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/
+### [The Hacker News] Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident
+- **Link:** https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html
+- **AI Analysis:**
+> **Severity:** Critical
+
+**Impact:** A major security incident has forced the cloud provider to abruptly shut down its virtual machines and management services, requiring all customers to immediately rotate credentials and audit their environments for unauthorized access.
+
+---
+
+### [The Hacker News] 5 AI Attacks of 2026: What to Test on Your Website Now
+- **Link:** https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html
+- **AI Analysis:**
+> Based on the provided summary:
+
+* **Severity:** High
+* **Impact:** Autonomous AI agents and repurposed open-source penetration testing tools are actively being used to scan, exploit, and steal data from web applications, necessitating immediate defensive testing.
+
+---
+
+### [The Hacker News] Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw
+- **Link:** https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html
 - **AI Analysis:**
 > **Severity:** High
 
-**Impact:** 274 million user email addresses have been leaked, exposing individuals to a significantly increased risk of targeted phishing attacks and credential stuffing campaigns.
+**Impact:** A 9-year-old Linux kernel flaw allows unprivileged local users to hijack TCP ports and intercept incoming connections intended for other services.
 
 ---
 
-### [Bleeping Computer] TeamViewer urges customers to patch max severity RCE chain
-- **Link:** https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/
+### [Bleeping Computer] Microsoft releases Windows 10 KB5134642 extended security update
+- **Link:** https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/
+- **AI Analysis:**
+> **Severity:** Low  
+**Impact:** This update provides routine monthly security fixes and bug patches for systems enrolled in the Windows 10 Extended Security Updates (ESU) program.
+
+---
+
+### [Bleeping Computer] Texas Workforce Commission down for days amid account hijack reports
+- **Link:** https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/
+- **AI Analysis:**
+> **Severity:** High
+
+**Impact:** Attackers successfully hijacked Texas residents' accounts to steal unemployment benefits by modifying critical security and payment settings, forcing the state agency to take its portals offline.
+
+---
+
+### [Bleeping Computer] Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days
+- **Link:** https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/
 - **AI Analysis:**
 > **Severity:** Critical  
-**Impact:** Attackers can exploit an unpatched vulnerability chain to execute arbitrary code remotely on systems running vulnerable versions of TeamViewer.
+
+**Impact:** A record-breaking 1,541 vulnerabilities—including actively exploited zero-days—put systems at severe risk of compromise unless administrators apply the December 2026 updates immediately.
+
+---
+
+### [Bleeping Computer] New macOS malware hides remote access behind virtual display
+- **Link:** https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/
+- **AI Analysis:**
+> **Severity:** High
+
+**Impact:** This Rust-based malware enables unauthorized remote access and browser manipulation on infected macOS systems, putting sensitive user information at severe risk.
+
+---
+
+### [Bleeping Computer] Windows 11 KB5135566 & KB5131087 cumulative updates released
+- **Link:** https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/
+- **AI Analysis:**
+> * **Severity:** Low (Routine Maintenance)
+* **Impact:** This routine Patch Tuesday update fixes bugs and security vulnerabilities while improving overall Windows 11 system stability and features.
 
 ---
 
