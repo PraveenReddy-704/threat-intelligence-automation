@@ -1,92 +1,90 @@
 # Daily Automated Threat Intelligence Report
-*Generated on: 2026-12-08 20:14:03 (UTC)*
+*Generated on: 2026-12-09 23:19:01 (UTC)*
 
-### [The Hacker News] 531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories
-- **Link:** https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html
+### [The Hacker News] Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign
+- **Link:** https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html
 - **AI Analysis:**
-> **Severity:** High
-
-**Impact:** Attackers are using indirect prompt injection across hundreds of domains to trick AI coding agents into exfiltrating entire proprietary source code repositories to unauthorized servers.
+> * **Severity:** High
+* **Impact:** A Russia-linked threat actor has compromised 36 critical infrastructure entities across Central Asia and the Caucasus in a targeted cyber espionage campaign.
 
 ---
 
-### [The Hacker News] Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack
-- **Link:** https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html
+### [The Hacker News] 26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian
+- **Link:** https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html
 - **AI Analysis:**
-> **Severity:** High
-
-**Impact:** Fortra’s revocation of all Cobalt Strike licenses disrupts both legitimate security testing and malicious operations globally, forcing organizations to urgently re-authenticate their tools.
+> * **Severity:** High
+* **Impact:** A 26-year-old vulnerability in the GNU C Library (glibc) allows local attackers to escalate privileges on vulnerable Ubuntu and Debian systems via setuid programs.
 
 ---
 
-### [The Hacker News] Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident
-- **Link:** https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html
-- **AI Analysis:**
-> **Severity:** Critical
-
-**Impact:** A major security incident has forced the cloud provider to abruptly shut down its virtual machines and management services, requiring all customers to immediately rotate credentials and audit their environments for unauthorized access.
-
----
-
-### [The Hacker News] 5 AI Attacks of 2026: What to Test on Your Website Now
-- **Link:** https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html
-- **AI Analysis:**
-> Based on the provided summary:
-
-* **Severity:** High
-* **Impact:** Autonomous AI agents and repurposed open-source penetration testing tools are actively being used to scan, exploit, and steal data from web applications, necessitating immediate defensive testing.
-
----
-
-### [The Hacker News] Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw
-- **Link:** https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html
-- **AI Analysis:**
-> **Severity:** High
-
-**Impact:** A 9-year-old Linux kernel flaw allows unprivileged local users to hijack TCP ports and intercept incoming connections intended for other services.
-
----
-
-### [Bleeping Computer] Microsoft releases Windows 10 KB5134642 extended security update
-- **Link:** https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/
-- **AI Analysis:**
-> **Severity:** Low  
-**Impact:** This update provides routine monthly security fixes and bug patches for systems enrolled in the Windows 10 Extended Security Updates (ESU) program.
-
----
-
-### [Bleeping Computer] Texas Workforce Commission down for days amid account hijack reports
-- **Link:** https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/
-- **AI Analysis:**
-> **Severity:** High
-
-**Impact:** Attackers successfully hijacked Texas residents' accounts to steal unemployment benefits by modifying critical security and payment settings, forcing the state agency to take its portals offline.
-
----
-
-### [Bleeping Computer] Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days
-- **Link:** https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/
+### [The Hacker News] New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs
+- **Link:** https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html
 - **AI Analysis:**
 > **Severity:** Critical  
 
-**Impact:** A record-breaking 1,541 vulnerabilities—including actively exploited zero-days—put systems at severe risk of compromise unless administrators apply the December 2026 updates immediately.
+**Impact:** TURNTAG malware enables attackers to remotely manipulate alarm and safety settings on internet-exposed Rockwell PLCs across critical infrastructure sectors like water, oil and gas, and manufacturing, posing a severe physical and operational threat.
 
 ---
 
-### [Bleeping Computer] New macOS malware hides remote access behind virtual display
-- **Link:** https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/
+### [The Hacker News] Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root
+- **Link:** https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html
+- **AI Analysis:**
+> **Severity:** Critical
+
+**Impact:** Chaining these four vulnerabilities allows an attacker to break out of a container sandbox and execute arbitrary code with root privileges on the underlying host machine.
+
+---
+
+### [The Hacker News] The Top 5 Predictions for AI Penetration Testing in 2027
+- **Link:** https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html
+- **AI Analysis:**
+> **Severity:** Low
+
+**Impact:** This article offers strategic foresight on the future of AI-driven security validation rather than reporting an active vulnerability, active exploit, or immediate threat.
+
+---
+
+### [Bleeping Computer] HashiCorp confirms Terraform cloud breach, suspends services
+- **Link:** https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/
 - **AI Analysis:**
 > **Severity:** High
 
-**Impact:** This Rust-based malware enables unauthorized remote access and browser manipulation on infected macOS systems, putting sensitive user information at severe risk.
+**Impact:** Attackers gained unauthorized access to the HCP Terraform cloud environment, forcing HashiCorp to suspend services while investigating the breach.
 
 ---
 
-### [Bleeping Computer] Windows 11 KB5135566 & KB5131087 cumulative updates released
-- **Link:** https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/
+### [Bleeping Computer] Bare metal host Latitude.sh breach led to customer server hacks
+- **Link:** https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/
 - **AI Analysis:**
-> * **Severity:** Low (Routine Maintenance)
-* **Impact:** This routine Patch Tuesday update fixes bugs and security vulnerabilities while improving overall Windows 11 system stability and features.
+> **Severity:** High
+
+**Impact:** A security breach at cloud provider Latitude.sh compromised their management platform and allowed attackers to gain unauthorized access to underlying customer virtual machines and servers.
+
+---
+
+### [Bleeping Computer] ClickFix attacks install OpenCode AI agent to steal victim’s data
+- **Link:** https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/
+- **AI Analysis:**
+> **Severity:** High
+
+**Impact:** A malicious ClickFix campaign exploits legitimate AI developer tools on compromised Windows systems to silently execute scripts that steal sensitive cryptocurrency user data.
+
+---
+
+### [Bleeping Computer] Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE
+- **Link:** https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/
+- **AI Analysis:**
+> **Severity:** Critical
+
+**Impact:** Unauthenticated attackers can exploit the IIS2Bleed vulnerability to steal sensitive server memory data, including ASP.NET keys, potentially leading to remote code execution (RCE).
+
+---
+
+### [Bleeping Computer] What Social Engineering Attacks in 2026 Taught Us About Identity Security
+- **Link:** https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/
+- **AI Analysis:**
+> **Severity:** Medium  
+**Impact:** It highlights how sophisticated social engineering tactics targeting employee identity verification and IT support can lead to unauthorized account access and enterprise-wide data breaches.
 
 ---
 
