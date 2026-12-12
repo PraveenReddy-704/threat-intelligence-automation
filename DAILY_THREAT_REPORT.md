@@ -1,90 +1,91 @@
 # Daily Automated Threat Intelligence Report
-*Generated on: 2026-12-11 01:23:37 (UTC)*
+*Generated on: 2026-12-12 01:22:08 (UTC)*
 
-### [The Hacker News] Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation
-- **Link:** https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html
-- **AI Analysis:**
-> * **Severity:** Critical
-* **Impact:** Unauthenticated attackers can remotely execute arbitrary code on vulnerable FortiManager and FortiAnalyzer instances currently being exploited in the wild.
-
----
-
-### [The Hacker News] Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls
-- **Link:** https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html
+### [The Hacker News] Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data
+- **Link:** https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html
 - **AI Analysis:**
 > **Severity:** Critical
 
-**Impact:** Exploitation of this SAML authentication flaw allows attackers to disrupt affected Palo Alto Networks firewalls and potentially compromise enterprise perimeter security.
+**Impact:** Exploitation of this critical Vite flaw allows threat actors to execute arbitrary code and deploy the Havoc C2 framework on compromised development environments.
 
 ---
 
-### [The Hacker News] ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories
-- **Link:** https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html
+### [The Hacker News] Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers
+- **Link:** https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html
 - **AI Analysis:**
-> Based on the provided title and summary:
-
-* **Severity:** Critical
-* **Impact:** The roundup highlights severe vulnerabilities and attack vectors—including zero-click RCE, Linux backdoors, and weaponized security tools—that allow attackers to compromise systems completely undetected under the guise of legitimate software and websites.
+> * **Severity:** High
+* **Impact:** Threat actors are actively probing honeypots to exploit the IIS2Bleed vulnerability (CVE-2026-145705), which could allow attackers to leak sensitive memory contents from vulnerable Microsoft IIS servers.
 
 ---
 
-### [The Hacker News] Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws
-- **Link:** https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html
-- **AI Analysis:**
-> **Severity:** Critical
-
-**Impact:** Attackers can execute arbitrary code and
- manipulate data in applications that process untrusted JSON inputs using the vulnerable library.
-
----
-
-### [The Hacker News] Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace
-- **Link:** https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html
-- **AI Analysis:**
-> **Severity:** Critical
-
-**Impact:** Two unprivileged local vulnerabilities in the Linux kernel's TCP/IP stack allow ordinary users to escalate their privileges to root without requiring user namespaces.
-
----
-
-### [Bleeping Computer] Exposed ransomware server reveals 238 compromised FortiGate firewalls
-- **Link:** https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/
-- **AI Analysis:**
-> **Severity:** Critical  
-**Impact:** Compromise of 238 FortiGate firewalls across 27 countries exposes corporate networks to credential theft and subsequent ransomware attacks.
-
----
-
-### [Bleeping Computer] New Palo Alto Networks PAN-OS flaw actively targeted in attacks
-- **Link:** https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/
-- **AI Analysis:**
-> * **Severity:** Critical
-* **Impact:** Threat actors are actively exploiting this firewall vulnerability in the wild, potentially allowing unauthorized access or compromise of affected enterprise networks.
-
----
-
-### [Bleeping Computer] New TurnTag ICS malware changed settings in attacks on water utilities
-- **Link:** https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/
+### [The Hacker News] Inside Pentera Apps: How an AI Agent Reasons Through an Attack
+- **Link:** https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html
 - **AI Analysis:**
 > **Severity:** High
 
-**Impact:** The TurnTag malware actively manipulates industrial controller settings in U.S. water utilities, posing a severe threat to critical infrastructure operations and public safety.
+**Impact:** An autonomous AI agent successfully exploited a price manipulation vulnerability to purchase a retail item for one cent, demonstrating that automated testing can uncover critical business logic flaws in e-commerce applications.
 
 ---
 
-### [Bleeping Computer] Microsoft releases emergency patch for new IIS zero-day exploited in attacks
-- **Link:** https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/
+### [The Hacker News] GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories
+- **Link:** https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html
 - **AI Analysis:**
-> * **Severity:** Critical
-* **Impact:** Successful exploitation of this zero-day vulnerability in Microsoft IIS allows malicious actors to execute arbitrary code or compromise affected servers in active attacks, prompting the need for an emergency out-of-band patch.
+> **Severity:** High
+
+**Impact:** Compromised enterprise repositories could expose proprietary source code, internal tools, and potentially sensitive credentials or API keys belonging to GitHub's customers.
 
 ---
 
-### [Bleeping Computer] ShinyHunters FBI breach exposed sensitive data of at least 100,000 people
-- **Link:** https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/
+### [The Hacker News] SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit
+- **Link:** https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html
 - **AI Analysis:**
-> **Severity:** High  
-**Impact:** A ShinyHunters cyberattack on the FBI compromised the sensitive personal data of at least 100,000 individuals, with the final number of victims expected to grow significantly.
+> **Severity:** Critical
+
+**Impact:** A China-nexus espionage group exploited a Microsoft SharePoint zero-day and a firmware-resistant NetScaler bootkit to conduct stealthy, long-term intrusions into targeted enterprise environments months before patches became available.
+
+---
+
+### [Bleeping Computer] Ryanair data breach at payment provider impacts 500,000 passengers
+- **Link:** https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/
+- **AI Analysis:**
+> **Severity:** High
+
+**Impact:** A third-party data breach at payment provider APEXX exposed the personal and financial information of approximately 500,000 Ryanair passengers, creating significant risks for identity theft and financial fraud.
+
+---
+
+### [Bleeping Computer] Logitech Harmony cloud outage leaves TV remotes unusable for days
+- **Link:** https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/
+- **AI Analysis:**
+> **Severity:** Medium  
+**Impact:** A cloud service outage disrupted Logitech Harmony universal remotes, leaving users unable to control their home entertainment systems for days.
+
+---
+
+### [Bleeping Computer] Czech government shuts down IT systems to contain cyberattack
+- **Link:** https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/
+- **AI Analysis:**
+> **Severity:** High
+
+**Impact:** The Czech Ministry of the Interior voluntarily took its IT systems offline to contain a severe cyberattack, temporarily disrupting critical government digital operations.
+
+---
+
+### [Bleeping Computer] Unpatched critical orjson Python library flaws allow code execution
+- **Link:** https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/
+- **AI Analysis:**
+> **Severity:** Critical
+
+**Impact:** Unpatched vulnerabilities in the popular Python JSON library allow attackers to execute arbitrary code, escalate privileges, and access sensitive information.
+
+---
+
+### [Bleeping Computer] FL Studio tells users 'please update' to fix code execution flaw
+- **Link:** https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/
+- **AI Analysis:**
+> **Severity:** High
+
+**Impact:** Opening a maliciously crafted project file allows attackers to execute arbitrary code on the victim's computer across nearly all versions of the software.
 
 ---
 
