@@ -1,47 +1,75 @@
 # Daily Automated Threat Intelligence Report
-*Generated on: 2026-12-12 01:22:08 (UTC)*
+*Generated on: 2026-12-12 23:56:24 (UTC)*
+
+### [The Hacker News] Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps
+- **Link:** https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html
+- **AI Analysis:**
+> **Severity:** High
+
+**Impact:** A vulnerability in Ledger hardware wallets and specific crypto apps could allow attackers to derive private keys and steal funds if users sign a sufficient number of transactions using affected accounts.
+
+---
+
+### [The Hacker News] HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline
+- **Link:** https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html
+- **AI Analysis:**
+> **Severity:** High
+
+**Impact:** A subset of customers suffered unauthorized data exposure in a cloud infrastructure management platform that remains completely offline due to an active security breach.
+
+---
+
+### [The Hacker News] NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access
+- **Link:** https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html
+- **AI Analysis:**
+> **Severity:** High
+
+**Impact:** Threat actors are leveraging the ARTEX AI framework to rapidly harvest cryptographic keys and credentials following the exploitation of the NemesIIS vulnerability, enabling persistent unauthorized access even after patches are applied.
+
+---
+
+### [The Hacker News] Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory
+- **Link:** https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html
+- **AI Analysis:**
+> **Severity:** High
+
+**Impact:** This Russian state-sponsored backdoor allows attackers to dynamically execute arbitrary C# code directly in system memory after infection, making detection and forensic analysis significantly more difficult.
+
+---
 
 ### [The Hacker News] Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data
 - **Link:** https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html
 - **AI Analysis:**
 > **Severity:** Critical
 
-**Impact:** Exploitation of this critical Vite flaw allows threat actors to execute arbitrary code and deploy the Havoc C2 framework on compromised development environments.
+**Impact:** Threat actors are actively exploiting a critical Vite vulnerability (CVE-2026-140097) to compromise development servers and deploy the Havoc C2 framework using obfuscated shellcode.
 
 ---
 
-### [The Hacker News] Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers
-- **Link:** https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html
-- **AI Analysis:**
-> * **Severity:** High
-* **Impact:** Threat actors are actively probing honeypots to exploit the IIS2Bleed vulnerability (CVE-2026-145705), which could allow attackers to leak sensitive memory contents from vulnerable Microsoft IIS servers.
-
----
-
-### [The Hacker News] Inside Pentera Apps: How an AI Agent Reasons Through an Attack
-- **Link:** https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html
+### [Bleeping Computer] EVE Online data breach exposes players' real-world identities
+- **Link:** https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/
 - **AI Analysis:**
 > **Severity:** High
 
-**Impact:** An autonomous AI agent successfully exploited a price manipulation vulnerability to purchase a retail item for one cent, demonstrating that automated testing can uncover critical business logic flaws in e-commerce applications.
+**Impact:** The data breach exposes sensitive personal information by linking players' virtual in-game characters to their real-world identities, creating significant privacy risks and potential for targeted harassment or social engineering.
 
 ---
 
-### [The Hacker News] GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories
-- **Link:** https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html
+### [Bleeping Computer] AI-powered cyberattacks can be disrupted by Tetris, Breakout
+- **Link:** https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/
+- **AI Analysis:**
+> **Severity:** Low
+
+**Impact:** Researchers demonstrated that embedding classic video games like Tetris and Breakout into target environments can successfully distract and delay autonomous AI cyberagents, wasting their time and computing resources.
+
+---
+
+### [Bleeping Computer] Mobile Apps Are on the Front Line of Financial Cybercrime
+- **Link:** https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/
 - **AI Analysis:**
 > **Severity:** High
 
-**Impact:** Compromised enterprise repositories could expose proprietary source code, internal tools, and potentially sensitive credentials or API keys belonging to GitHub's customers.
-
----
-
-### [The Hacker News] SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit
-- **Link:** https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html
-- **AI Analysis:**
-> **Severity:** Critical
-
-**Impact:** A China-nexus espionage group exploited a Microsoft SharePoint zero-day and a firmware-resistant NetScaler bootkit to conduct stealthy, long-term intrusions into targeted enterprise environments months before patches became available.
+**Impact:** The use of AI to scale the reverse-engineering of financial mobile apps threatens to expose sensitive credentials and API endpoints, leading to widespread financial fraud if deployed applications lack runtime protection.
 
 ---
 
@@ -50,42 +78,15 @@
 - **AI Analysis:**
 > **Severity:** High
 
-**Impact:** A third-party data breach at payment provider APEXX exposed the personal and financial information of approximately 500,000 Ryanair passengers, creating significant risks for identity theft and financial fraud.
+**Impact:** A data breach at Ryanair's third-party payment provider has exposed the personal information of approximately 500,000 passengers, creating significant risks for identity theft and financial fraud.
 
 ---
 
 ### [Bleeping Computer] Logitech Harmony cloud outage leaves TV remotes unusable for days
 - **Link:** https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/
 - **AI Analysis:**
-> **Severity:** Medium  
-**Impact:** A cloud service outage disrupted Logitech Harmony universal remotes, leaving users unable to control their home entertainment systems for days.
-
----
-
-### [Bleeping Computer] Czech government shuts down IT systems to contain cyberattack
-- **Link:** https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/
-- **AI Analysis:**
-> **Severity:** High
-
-**Impact:** The Czech Ministry of the Interior voluntarily took its IT systems offline to contain a severe cyberattack, temporarily disrupting critical government digital operations.
-
----
-
-### [Bleeping Computer] Unpatched critical orjson Python library flaws allow code execution
-- **Link:** https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/
-- **AI Analysis:**
-> **Severity:** Critical
-
-**Impact:** Unpatched vulnerabilities in the popular Python JSON library allow attackers to execute arbitrary code, escalate privileges, and access sensitive information.
-
----
-
-### [Bleeping Computer] FL Studio tells users 'please update' to fix code execution flaw
-- **Link:** https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/
-- **AI Analysis:**
-> **Severity:** High
-
-**Impact:** Opening a maliciously crafted project file allows attackers to execute arbitrary code on the victim's computer across nearly all versions of the software.
+> * **Severity:** Medium
+* **Impact:** A multi-day cloud outage rendered internet-dependent Logitech Harmony universal remotes completely unusable, disrupting users' ability to control their home entertainment systems.
 
 ---
 
