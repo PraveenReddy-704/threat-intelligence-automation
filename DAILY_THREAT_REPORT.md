@@ -1,87 +1,93 @@
 # Daily Automated Threat Intelligence Report
-*Generated on: 2026-12-15 04:54:12 (UTC)*
+*Generated on: 2026-12-16 03:38:39 (UTC)*
 
-### [The Hacker News] Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication
-- **Link:** https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html
-- **AI Analysis:**
-> **Severity:** High
-
-**Impact:** A Microsoft 365 flaw allowed attackers to spoof over 100 major brands and bypass email authentication, successfully delivering tens of millions of malicious emails directly to user inboxes.
-
----
-
-### [The Hacker News] Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown
-- **Link:** https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html
-- **AI Analysis:**
-> * **Severity:** High
-* **Impact:** The international takedown of Akira ransomware infrastructure and key arrests temporarily disrupts a major cybercrime operation responsible for hundreds of global attacks and millions in extortion.
-
----
-
-### [The Hacker News] ⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More
-- **Link:** https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html
-- **AI Analysis:**
-> **Severity:** High
-
-**Impact:** A diverse wave of sophisticated attacks—including zero-days, supply chain tampering, and AI exploitation—demonstrated that traditional vigilance like checking sender addresses is no longer sufficient to prevent breaches.
-
----
-
-### [The Hacker News] Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks
-- **Link:** https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html
-- **AI Analysis:**
-> * **Severity:** Critical
-* **Impact:** A U.S. security firm supplied zero-day exploits to Intellexa, enabling the Predator spyware to compromise mobile devices globally between 2021 and 2024.
-
----
-
-### [The Hacker News] Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS
-- **Link:** https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html
-- **AI Analysis:**
-> * **Severity:** Critical
-* **Impact:** Compromise of the official Zotero MCP server package enables threat actors to deliver a malware loader to Windows and macOS systems via infected AI assistant integrations.
-
----
-
-### [Bleeping Computer] Hackers poison Popup Maker plugin feed to backdoor WordPress websites
-- **Link:** https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/
-- **AI Analysis:**
-> **Severity:** Critical
-
-**Impact:** Threat actors compromised the official notification feed of a popular WordPress plugin to distribute malicious JavaScript, enabling widespread supply-chain backdoors across targeted websites.
-
----
-
-### [Bleeping Computer] Official Windows Mailbird installer compromised to push malware
-- **Link:** https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/
-- **AI Analysis:**
-> **Severity:** Critical
-
-**Impact:** A supply-chain compromise of the official Mailbird installer allowed attackers to distribute malware directly to users' Windows systems, leading to unauthorized remote access and potential system compromise.
-
----
-
-### [Bleeping Computer] Critical Python fastcore flaw unpatched 5 months after disclosure
-- **Link:** https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/
+### [The Hacker News] Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs
+- **Link:** https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html
 - **AI Analysis:**
 > **Severity:** Critical  
-**Impact:** Unpatched remote code execution or system compromise is possible for applications utilizing the vulnerable fastcore library due to publicly available exploit code.
+
+**Impact:** The attack compromised a software supply chain repository by modifying CI scripts and disabling log redacting, resulting in the public exposure and exfiltration of sensitive production secrets via GitHub Actions logs.
 
 ---
 
-### [Bleeping Computer] Akira ransomware disrupted in global takedown of 300 servers, domains
-- **Link:** https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/
+### [The Hacker News] Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC
+- **Link:** https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html
 - **AI Analysis:**
-> **Severity:** High  
-**Impact:** This international law enforcement operation temporarily disrupts the Akira ransomware gang's operations and infrastructure, reducing their immediate capability to launch attacks and extort victims globally.
+> **Severity:** High
+
+**Impact:** Flawed signature generation in unidentified software exposed
+ hundreds of Taproot private keys holding over 100 BTC, allowing researchers to theoretically drain the associated funds.
 
 ---
 
-### [Bleeping Computer] Backup is now a security control: Building the 2027 MSP stack
-- **Link:** https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/
+### [The Hacker News] Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses
+- **Link:** https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html
+- **AI Analysis:**
+> **Severity:** High
+
+**Impact:** The reintroduction of this bug compromises
+ user privacy by inadvertently exposing real IP addresses while using iCloud Private Relay.
+
+---
+
+### [The Hacker News] 2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027
+- **Link:** https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html
+- **AI Analysis:**
+> **Severity:** High
+
+**Impact:** The rise of sophisticated OAuth-abuse phishing tools and loaders requires SOC teams to significantly improve post-alert visibility to detect unauthorized account access and secondary payload executions.
+
+---
+
+### [The Hacker News] Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack
+- **Link:** https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html
+- **AI Analysis:**
+> **Severity:** Critical
+
+**Impact:** Unauthenticated attackers can bypass authentication controls and steal sensitive configurations from vulnerable Citrix NetScaler appliances in automated, rapid attacks.
+
+---
+
+### [Bleeping Computer] Hackers breach Redsys payment gateway, 500,000 credit cards exposed
+- **Link:** https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/
+- **AI Analysis:**
+> **Severity:** Critical
+
+**Impact:** A breach of the Redsys payment gateway has exposed sensitive financial data for 500,000 credit cards, creating an immediate risk of widespread financial fraud and unauthorized transactions.
+
+---
+
+### [Bleeping Computer] AI-powered attack hijacked DEUTZ SerDia updates to push infostealer
+- **Link:** https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/
+- **AI Analysis:**
+> **Severity:** Critical
+
+**Impact:** Compromised industrial update infrastructure was weaponized in an AI-powered supply-chain attack to deliver information-stealing malware to hundreds of organizations.
+
+---
+
+### [Bleeping Computer] Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks
+- **Link:** https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/
+- **AI Analysis:**
+> * **Severity:** High
+* **Impact:** The automated phishing kit enables rapid account takeovers and persistent access to Microsoft 365 environments across hundreds of organizations within seconds.
+
+---
+
+### [Bleeping Computer] Trend Micro discloses data breach after NemesIIS attacks
+- **Link:** https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/
+- **AI Analysis:**
+> **Severity:** High
+
+**Impact:** Threat actors exploited an IIS vulnerability to breach Trend Micro and steal sensitive customer information, including partner portal credentials.
+
+---
+
+### [Bleeping Computer] Cloud security: Credentials can be rotated, but trust can't
+- **Link:** https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/
 - **AI Analysis:**
 > **Severity:** High  
-**Impact:** Modern ransomware attacks specifically target backup infrastructure to eliminate recovery options, forcing Managed Service Providers (MSPs) to elevate backups from a traditional IT task to a critical security control.
+**Impact:** Compromised external CI/CD platforms can bypass standard credential rotations to maintain persistent, unauthorized access to sensitive cloud environments via abused trust relationships.
 
 ---
 
