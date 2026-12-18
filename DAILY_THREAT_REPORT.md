@@ -1,90 +1,90 @@
 # Daily Automated Threat Intelligence Report
-*Generated on: 2026-12-17 15:00:08 (UTC)*
+*Generated on: 2026-12-18 14:52:49 (UTC)*
 
-### [The Hacker News] Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers
-- **Link:** https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html
-- **AI Analysis:**
-> **Severity:** High  
-**Impact:** Attackers are abusing trusted CDNs like jsDelivr to inject stealthy payment card skimmers that bypass traditional detection mechanisms and exfiltrate sensitive customer checkout data.
-
----
-
-### [The Hacker News] When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027
-- **Link:** https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html
-- **AI Analysis:**
-> Based on the provided text, here is the security news analysis:
-
-*   **Severity:** High
-*   **Impact:** The increasing capability of AI systems to autonomously find and exploit software vulnerabilities threatens to accelerate cyberattacks to machine speeds, fundamentally altering the threat landscape by 2027.
-
----
-
-### [The Hacker News] Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations
-- **Link:** https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html
-- **AI Analysis:**
-> **Severity:** High
-
-**Impact:** Google faces a record $1 billion FTC penalty and must restructure its services to let parents and schools disable AI features to resolve child privacy violations.
-
----
-
-### [The Hacker News] To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17
-- **Link:** https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html
-- **AI Analysis:**
-> **Severity:** High
-
-**Impact:** The upcoming security release will address vulnerabilities affecting all supported PHP versions, potentially exposing applications to exploits if patches are not applied promptly.
-
----
-
-### [The Hacker News] Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs
-- **Link:** https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html
-- **AI Analysis:**
-> **Severity:** Critical
-
-**Impact:** Attackers have exploited a critical vulnerability to gain root access to email security gateways, allowing them to compromise sensitive corporate communications and erase forensic logs to cover their tracks.
-
----
-
-### [Bleeping Computer] Hackers now exploit max-severity SAP NetWeaver flaw in attacks
-- **Link:** https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/
+### [The Hacker News] Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft
+- **Link:** https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html
 - **AI Analysis:**
 > **Severity:** Critical  
-**Impact:** Attackers can exploit this maximum-severity vulnerability to bypass authentication and impersonate other users, potentially gaining full control over vulnerable SAP systems.
+
+**Impact:** Attackers possessing any valid key can achieve full administrative control of the LiteLLM gateway and steal sensitive AI provider API keys and master keys.
 
 ---
 
-### [Bleeping Computer] TikTok fined $2 bilion in Europe over addictive design
-- **Link:** https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/
+### [The Hacker News] Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors
+- **Link:** https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html
+- **AI Analysis:**
+> **Severity:** High  
+**Impact:** Iranian threat actors are deploying sophisticated watering-hole style attacks using spoofed media and think-tank websites to compromise high-profile targets—including former officials and geopolitical experts—with cross-platform backdoors.
+
+---
+
+### [The Hacker News] How to Prove Your AI Guardrails Stop Real Attacks
+- **Link:** https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html
 - **AI Analysis:**
 > **Severity:** Medium  
-**Impact:** TikTok faces a massive financial penalty for violating EU regulations regarding user well-being and addictive interface design.
+**Impact:** Organizations deploying AI applications without rigorous, ongoing validation of their guardrails remain vulnerable to undetected prompt injections and jailbreaks.
 
 ---
 
-### [Bleeping Computer] Microsoft: Users may need to reinstall Windows to fix update failures
-- **Link:** https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/
+### [The Hacker News] Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0
+- **Link:** https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html
 - **AI Analysis:**
-> **Severity:** Medium  
-**Impact:** Affected users may experience system update failures that ultimately require a complete Windows reinstallation to resolve.
+> * **Severity:** Critical
+* **Impact:** Multiple severe vulnerabilities, including two with a maximum CVSS score of 10.0, allow attackers to bypass access controls and smuggle hidden requests through the caching proxy.
 
 ---
 
-### [Bleeping Computer] Microsoft: Windows IIS2Bleed flaw now exploited in attacks
-- **Link:** https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/
+### [The Hacker News] CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal
+- **Link:** https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html
 - **AI Analysis:**
 > **Severity:** Critical
 
-**Impact:** Active exploitation of this kernel-level flaw allows remote attackers to compromise vulnerable Windows servers running IIS, potentially leading to system-wide takeover.
+**Impact:** Active exploitation of these critical vulnerabilities allows threat actors to compromise enterprise identity management, email gateways, and content management systems, posing an immediate risk to organizational security.
 
 ---
 
-### [Bleeping Computer] New GhostBroker Android malware uses 133 exploits to root devices
-- **Link:** https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/
+### [Bleeping Computer] New Barracuda ESG vulnerability exploited in zero-day attacks
+- **Link:** https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/
+- **AI Analysis:**
+> **Severity:** Critical  
+
+**Impact:** A zero-day command injection vulnerability in Barracuda Email Security Gateways is actively being exploited in the wild, allowing unauthenticated
+ attackers to execute arbitrary commands on vulnerable appliances.
+
+---
+
+### [Bleeping Computer] Deloitte data breach exposed info of nearly 390,000 employees
+- **Link:** https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/
+- **AI Analysis:**
+> * **Severity:** High
+* **Impact:** The breach exposed sensitive payroll and personal data for approximately 390,000 employees, significantly increasing their risk of targeted phishing and identity theft.
+
+---
+
+### [Bleeping Computer] SonicWall warns of critical SMA1000 flaw targeted in attacks
+- **Link:** https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/
 - **AI Analysis:**
 > **Severity:** Critical
 
-**Impact:** The malware compromises device integrity by exploiting over 100 vulnerabilities to gain root access, allowing attackers to take complete control of the infected Android device.
+**Impact:** Attackers are actively exploiting an authentication bypass vulnerability in SonicWall SMA1000 appliances to gain unauthorized access to targeted systems.
+
+---
+
+### [Bleeping Computer] 1Password links November security breach to fake job interview
+- **Link:** https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/
+- **AI Analysis:**
+> **Severity:** High
+
+**Impact:** A malicious actor compromised a developer's personal computer via a fake job interview, ultimately leading to a security breach that exposed internal system and customer data.
+
+---
+
+### [Bleeping Computer] Booking.com warns of third-party breach exposing ID verification data
+- **Link:** https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/
+- **AI Analysis:**
+> **Severity:** High  
+
+**Impact:** The breach exposes sensitive government-issued identification documents of customers to unauthorized parties, significantly increasing the risk of identity theft and targeted phishing attacks.
 
 ---
 
