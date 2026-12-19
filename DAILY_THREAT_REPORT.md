@@ -1,90 +1,93 @@
 # Daily Automated Threat Intelligence Report
-*Generated on: 2026-12-18 14:52:49 (UTC)*
+*Generated on: 2026-12-19 13:59:52 (UTC)*
 
-### [The Hacker News] Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft
-- **Link:** https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html
-- **AI Analysis:**
-> **Severity:** Critical  
-
-**Impact:** Attackers possessing any valid key can achieve full administrative control of the LiteLLM gateway and steal sensitive AI provider API keys and master keys.
-
----
-
-### [The Hacker News] Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors
-- **Link:** https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html
-- **AI Analysis:**
-> **Severity:** High  
-**Impact:** Iranian threat actors are deploying sophisticated watering-hole style attacks using spoofed media and think-tank websites to compromise high-profile targets—including former officials and geopolitical experts—with cross-platform backdoors.
-
----
-
-### [The Hacker News] How to Prove Your AI Guardrails Stop Real Attacks
-- **Link:** https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html
-- **AI Analysis:**
-> **Severity:** Medium  
-**Impact:** Organizations deploying AI applications without rigorous, ongoing validation of their guardrails remain vulnerable to undetected prompt injections and jailbreaks.
-
----
-
-### [The Hacker News] Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0
-- **Link:** https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html
-- **AI Analysis:**
-> * **Severity:** Critical
-* **Impact:** Multiple severe vulnerabilities, including two with a maximum CVSS score of 10.0, allow attackers to bypass access controls and smuggle hidden requests through the caching proxy.
-
----
-
-### [The Hacker News] CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal
-- **Link:** https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html
-- **AI Analysis:**
-> **Severity:** Critical
-
-**Impact:** Active exploitation of these critical vulnerabilities allows threat actors to compromise enterprise identity management, email gateways, and content management systems, posing an immediate risk to organizational security.
-
----
-
-### [Bleeping Computer] New Barracuda ESG vulnerability exploited in zero-day attacks
-- **Link:** https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/
-- **AI Analysis:**
-> **Severity:** Critical  
-
-**Impact:** A zero-day command injection vulnerability in Barracuda Email Security Gateways is actively being exploited in the wild, allowing unauthenticated
- attackers to execute arbitrary commands on vulnerable appliances.
-
----
-
-### [Bleeping Computer] Deloitte data breach exposed info of nearly 390,000 employees
-- **Link:** https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/
-- **AI Analysis:**
-> * **Severity:** High
-* **Impact:** The breach exposed sensitive payroll and personal data for approximately 390,000 employees, significantly increasing their risk of targeted phishing and identity theft.
-
----
-
-### [Bleeping Computer] SonicWall warns of critical SMA1000 flaw targeted in attacks
-- **Link:** https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/
-- **AI Analysis:**
-> **Severity:** Critical
-
-**Impact:** Attackers are actively exploiting an authentication bypass vulnerability in SonicWall SMA1000 appliances to gain unauthorized access to targeted systems.
-
----
-
-### [Bleeping Computer] 1Password links November security breach to fake job interview
-- **Link:** https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/
+### [The Hacker News] Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP
+- **Link:** https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html
 - **AI Analysis:**
 > **Severity:** High
 
-**Impact:** A malicious actor compromised a developer's personal computer via a fake job interview, ultimately leading to a security breach that exposed internal system and customer data.
+**Impact:** Attackers can remotely trigger a critical Linux kernel vulnerability over a standard, single TCP connection without requiring Multipath TCP to be enabled.
 
 ---
 
-### [Bleeping Computer] Booking.com warns of third-party breach exposing ID verification data
-- **Link:** https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/
+### [The Hacker News] Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA
+- **Link:** https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html
 - **AI Analysis:**
-> **Severity:** High  
+> **Severity:** High
 
-**Impact:** The breach exposes sensitive government-issued identification documents of customers to unauthorized parties, significantly increasing the risk of identity theft and targeted phishing attacks.
+**Impact:** Five malicious apps on the Apple App Store successfully bypassed two-factor authentication (2FA) to hijack users' Facebook accounts
+ by masquerading as Meta's Muse AI.
+
+---
+
+### [The Hacker News] Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers
+- **Link:** https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html
+- **AI Analysis:**
+> **Severity:** High (Confirmed by CISA KEV catalog inclusion and active exploitation)
+
+**Impact:** Active exploitation of these flaws allows unauthorized attackers to target Linux hosting servers running vulnerable Acronis Backup plugins for cPanel and WHM, potentially leading to full system compromise.
+
+---
+
+### [The Hacker News] New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks
+- **Link:** https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html
+- **AI Analysis:**
+> **Severity:** High
+
+**Impact:** Threat actors are using ClickFix social engineering and compromised WordPress sites to deploy a novel Rust-based backdoor capable of stealthy in-memory execution and worm-like self-propagation.
+
+---
+
+### [The Hacker News] Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs
+- **Link:** https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html
+- **AI Analysis:**
+> **Severity:** Critical
+
+**Impact:** Threat actors are actively exploiting multiple severe vulnerabilities, including critical remote code execution (RCE) flaws, in Mitel MiCollab and MiVoice systems to compromise affected environments.
+
+---
+
+### [Bleeping Computer] Quest Diagnostics breach exposes health data of 2.45 million patients
+- **Link:** https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/
+- **AI Analysis:**
+> **Severity:** Critical  
+
+**Impact:** Exposing the personal and medical information of 2.45 million patients significantly increases their risk of medical identity theft and targeted fraud.
+
+---
+
+### [Bleeping Computer] FreshBooks takes accounting platform offline after security threat
+- **Link:** https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/
+- **AI Analysis:**
+> **Severity:** High
+
+**Impact:** FreshBooks took its cloud accounting platform offline following a security threat, completely disrupting customer access to critical financial services and invoicing for over 24 hours.
+
+---
+
+### [Bleeping Computer] Polish energy giants hit by cyberattacks disrupting gas station sales
+- **Link:** https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/
+- **AI Analysis:**
+> **Severity:** High
+
+**Impact:** The cyberattacks disrupted critical energy infrastructure operations, halted gas station sales for major Polish firms, and potentially compromised sensitive data.
+
+---
+
+### [Bleeping Computer] Side-channel attack could leak 1Password vault data to any site
+- **Link:** https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/
+- **AI Analysis:**
+> **Severity:** High
+
+**Impact:** A side-channel vulnerability in the default 1Password browser extension configuration allows any visited website to potentially steal sensitive user data like email addresses, names, and credit card information while the vault is unlocked.
+
+---
+
+### [Bleeping Computer] Chatbots Are Your Frontline and Your Biggest Risk
+- **Link:** https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/
+- **AI Analysis:**
+> **Severity:** Medium  
+**Impact:** Organizations face compliance violations, regulatory penalties, and sensitive data exposure from unpredictable AI chatbot behavior, even when interacting with legitimate users.
 
 ---
 
