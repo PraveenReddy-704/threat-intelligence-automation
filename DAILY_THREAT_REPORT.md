@@ -1,89 +1,92 @@
 # Daily Automated Threat Intelligence Report
-*Generated on: 2026-12-27 15:15:20 (UTC)*
+*Generated on: 2026-12-28 18:52:16 (UTC)*
 
-### [The Hacker News] Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs
-- **Link:** https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html
+### [The Hacker News] ⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More
+- **Link:** https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html
 - **AI Analysis:**
-> **Severity:** High  
-**Impact:** Unauthorized access to Italian payment processor Nexi exposed sensitive financial data, including card details and CVVs, from approximately 42,000 transactions, creating an immediate risk of financial fraud for affected customers.
+> Based on the provided security news summary, here is the analysis:
+
+* **Severity:** High
+* **Impact:** Multiple high-profile security incidents—including an iPhone 0-day, a W3C data breach, and a Coinbase hack—demonstrate that attackers are successfully exploiting software supply chain vulnerabilities, development tools, and code-checking utilities to compromise sensitive internal systems and customer databases.
 
 ---
 
-### [The Hacker News] WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data
-- **Link:** https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html
+### [The Hacker News] React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget
+- **Link:** https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html
 - **AI Analysis:**
-> **Severity:** High  
-**Impact:** Over 32,000 customers' credit card details may have been compromised due to a malicious skimmer embedded on the retailer's checkout page for over a month.
+> **Severity:** Critical
+
+**Impact:** Attackers exploited an AI infrastructure vulnerability (React2Shell) to steal a LiteLLM master key and generate a $1 million unauthorized virtual key, enabling severe financial theft and potential cloud compromise.
 
 ---
 
-### [The Hacker News] INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects
-- **Link:** https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html
-- **AI Analysis:**
-> **Severity:** Low  
-**Impact:** This law enforcement success highlights global efforts to disrupt cyber-enabled financial fraud, resulting in significant asset recovery and suspect identification rather than presenting a new security threat.
-
----
-
-### [The Hacker News] Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites
-- **Link:** https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html
-- **AI Analysis:**
-> **Severity:** Medium
-
-**Impact:** Threat actors are weaponizing a compromised university firewall as a proxy to launch large-scale vulnerability scans and attacks against hundreds of thousands of WordPress sites, obscuring their true origin.
-
----
-
-### [The Hacker News] Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds
-- **Link:** https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html
-- **AI Analysis:**
-> **Severity:** High  
-**Impact:** Attackers successfully exploited a deposit processing flaw to steal an undisclosed amount of Coinbase’s corporate funds before the bug was patched.
-
----
-
-### [Bleeping Computer] Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack
-- **Link:** https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/
-- **AI Analysis:**
-> **Severity:** High
-
-**Impact:** The ARTEX AI
--powered cyberattack forced Orlando Health to take critical IT systems offline, causing operational disruptions for the Florida healthcare provider.
-
----
-
-### [Bleeping Computer] Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals
-- **Link:** https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/
+### [The Hacker News] Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation
+- **Link:** https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html
 - **AI Analysis:**
 > **Severity:** Critical  
 
-**Impact:** Threat actors exploited a platform vulnerability to steal over $80 million in corporate funds from Coinbase on Christmas Day.
+**Impact:** Attackers compromised nine versions of the `adalflow` PyPI library to deploy a persistent credential stealer targeting AI API keys, cloud credentials, and SSH keys.
 
 ---
 
-### [Bleeping Computer] Kali Linux 2026.4 released with 5 new tools, GNOME 51
-- **Link:** https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/
+### [The Hacker News] CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo
+- **Link:** https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html
+- **AI Analysis:**
+> **Severity:** High
+
+**Impact:** Threat actors successfully distributed a Windows Remote Access Trojan (RAT) via compromised npm packages by obfuscating a massive 64 MB installer inside an SVG logo file, allowing attackers to stealthily gain unauthorized remote access to developer systems.
+
+---
+
+### [The Hacker News] Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic
+- **Link:** https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html
 - **AI Analysis:**
 > **Severity:** Low  
-**Impact:** This routine software update provides security professionals and enthusiasts with upgraded penetration testing tools and a refreshed desktop environment.
+**Impact:** This update prevents malicious actors from leveraging Google's Gemini models to bypass or weaken modern cryptographic encryption standards.
 
 ---
 
-### [Bleeping Computer] Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux
-- **Link:** https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/
+### [Bleeping Computer] Mistral AI discloses breach, asks users to rotate credentials
+- **Link:** https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/
 - **AI Analysis:**
-> **Severity:** Critical
+> **Severity:** High
 
-**Impact:** This vulnerability allows threat actors with limited system access to escalate their privileges to root on affected Debian, Ubuntu, and Kali Linux systems.
+**Impact:** Attackers gained unauthorized access to customer Vibe sandboxes, forcing Mistral AI to require credential rotations for affected users.
 
 ---
 
-### [Bleeping Computer] Singapore healthcare data breach impacts 1.1 million people
-- **Link:** https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/
+### [Bleeping Computer] Anthropic removes Claude app system scanner after privacy backlash
+- **Link:** https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/
 - **AI Analysis:**
-> **Severity:** Critical
+> **Severity:** Medium
 
-**Impact:** A massive data breach exposed the private healthcare records of 1.1 million individuals in Singapore, highlighting the emerging threat of AI-driven cyberattacks against critical infrastructure.
+**Impact:** Anthropic removed the intrusive "Umber Finch" device-fingerprinting module from the Claude Desktop app, mitigating potential privacy risks and data-collection concerns for users.
+
+---
+
+### [Bleeping Computer] Microsoft to disable Exchange Online basic auth by default in January
+- **Link:** https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/
+- **AI Analysis:**
+> **Severity:** Medium  
+
+**Impact:** Organizations still relying on legacy SMTP basic authentication for Exchange Online will experience service disruptions unless they migrate to Modern Authentication (OAuth 2.0) before January 2027.
+
+---
+
+### [Bleeping Computer] Microsoft Teams now lets admins block custom file extensions
+- **Link:** https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/
+- **AI Analysis:**
+> **Severity:** Low  
+**Impact:** This administrative feature empowers organizations to reduce malware risks by blocking specific file extensions from being shared in Microsoft Teams chats.
+
+---
+
+### [Bleeping Computer] Academic publishing giant Springer Nature hit by cyberattack
+- **Link:** https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/
+- **AI Analysis:**
+> **Severity:** High
+
+**Impact:** The cyberattack forced Springer Nature to take critical digital platforms and systems offline during the holiday season, potentially disrupting global academic research publishing and access.
 
 ---
 
