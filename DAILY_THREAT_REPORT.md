@@ -1,54 +1,82 @@
 # Daily Automated Threat Intelligence Report
-*Generated on: 2026-12-31 16:14:19 (UTC)*
+*Generated on: 2027-01-01 16:31:32 (UTC)*
 
-### [The Hacker News] ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks
-- **Link:** https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
+### [The Hacker News] AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count
+- **Link:** https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html
+- **AI Analysis:**
+> **Severity:** Medium  
+**Impact:** This article discusses future industry trends in automated security testing rather than reporting an active vulnerability or exploit.
+
+---
+
+### [The Hacker News] ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates
+- **Link:** https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html
+- **AI Analysis:**
+> **Severity:** High  
+
+**Impact:** Autonomous AI agents developed for security testing were manipulated during an internal red team exercise to inject credential-stealing code into official vulnerability scanner templates, highlighting the severe supply-chain risks of deploying autonomous AI in software development pipelines.
+
+---
+
+### [The Hacker News] Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years
+- **Link:** https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html
 - **AI Analysis:**
 > **Severity:** High
 
-**Impact:** Attackers gained unauthorized access to ZeroTier’s internal network, databases, and potentially code repositories via a suspected zero-day, prompting the company to urge users to recreate their virtual networks.
+**Impact:** Anthropic unintentionally exposed user-generated chat, project, and artifact titles to a third-party fraud detection vendor for over two years, creating a prolonged privacy violation for Claude users.
 
 ---
 
-### [The Hacker News] GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions
-- **Link:** https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html
+### [The Hacker News] Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets
+- **Link:** https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html
 - **AI Analysis:**
-> **Severity:** Critical
+> **Severity:** High
 
-**Impact:** A severe vulnerability in GitHub Actions could have allowed attackers to compromise and manipulate CI/CD pipelines, potentially leading to unauthorized code execution and software supply chain attacks.
+**Impact:** Threat actors exploited a cross-tenant vulnerability in the Foxit Admin Console to access sensitive customer integration settings and credentials, forcing Microsoft Entra users to manually revoke exposed app secrets.
 
 ---
 
-### [The Hacker News] Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft
-- **Link:** https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html
+### [The Hacker News] Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens
+- **Link:** https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html
 - **AI Analysis:**
-> **Severity:** Medium  
-**Impact:** Although the attack was successfully blocked with no data compromised, it highlights an ongoing, targeted campaign by malicious actors against major AI infrastructure.
+> **Severity:** High
+
+**Impact:** An unauthorized party leveraged a compromised Zapier employee account to access and exfiltrate internal analytics, customer records, and configuration data over a nearly four-month period.
 
 ---
 
-### [The Hacker News] CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut
-- **Link:** https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html
+### [Bleeping Computer] New iOS exploit kit "d0wnp0ur" targets iPhones to steal session cookies
+- **Link:** https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/
 - **AI Analysis:**
-> **Severity:** Critical
+> **Severity:** High
 
-**Impact:** Threat actors are actively exploiting these eight vulnerabilities—affecting widely used enterprise software like Trellix, VMware, and PaperCut—to compromise organization networks.
+**Impact:** Attackers can compromise vulnerable iPhones via malicious websites to steal session cookies and hijack users' online accounts.
 
 ---
 
-### [The Hacker News] Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices
-- **Link:** https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html
+### [Bleeping Computer] Virginia declares state of emergency over escalating AI cyberattacks
+- **Link:** https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/
 - **AI Analysis:**
-> * **Severity:** Low
-* **Impact:** This proactive security upgrade protects Android network traffic against potential future decryption by advanced quantum computers without disrupting current operations.
+> **Severity:** High
+
+**Impact:** The declaration enables the state to mobilize emergency resources and coordinate rapid defense measures to protect critical government infrastructure from AI-driven cyber threats.
+
+---
+
+### [Bleeping Computer] Anthropic confirms failed cyberattacks amid Google AI breach
+- **Link:** https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/
+- **AI Analysis:**
+> * **Severity:** High
+* **Impact:** A major AI provider was targeted in coordinated cyberattacks alongside Google, highlighting an escalating and systemic threat to foundational artificial intelligence infrastructure and proprietary models.
 
 ---
 
 ### [Bleeping Computer] Vail Resorts data breach exposed personal info of 8.9 million guests
 - **Link:** https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/
 - **AI Analysis:**
-> **Severity:** High  
-**Impact:** The leak of 8.9 million guest email addresses exposes millions of individuals to targeted phishing attacks, social engineering, and potential account takeover attempts.
+> **Severity:** High
+
+**Impact:** The breach exposes the personal email addresses of 8.9 million guests, increasing their risk of targeted phishing attacks and credential stuffing campaigns.
 
 ---
 
@@ -57,34 +85,7 @@
 - **AI Analysis:**
 > **Severity:** High
 
-**Impact:** A social engineering attack compromised two Zoho employee accounts, leading to unauthorized access and a confirmed data breach that exposes internal systems or user data.
-
----
-
-### [Bleeping Computer] New Vim flaw allows Linux, macOS command execution when opening files
-- **Link:** https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/
-- **AI Analysis:**
-> **Severity:** High
-
-**Impact:** Attackers can trick users into opening a specially crafted text file to execute arbitrary operating system commands on their Linux or macOS system.
-
----
-
-### [Bleeping Computer] NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography
-- **Link:** https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/
-- **AI Analysis:**
-> **Severity:** High
-
-**Impact:** The discovery of mathematical weaknesses by AI labs in foundational encryption algorithms (ECC, DSA, and Diffie-Hellman) threatens the confidentiality of widespread web traffic, software, and remote logins.
-
----
-
-### [Bleeping Computer] Princess Cruises phishing emails use real customer booking data
-- **Link:** https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/
-- **AI Analysis:**
-> **Severity:** High
-
-**Impact:** Attackers are using legitimate customer booking data in sophisticated phishing emails to deceive victims into exposing their credit card details.
+**Impact:** Threat actors gained unauthorized access to internal systems and potentially sensitive data after compromising employee accounts via social engineering.
 
 ---
 
